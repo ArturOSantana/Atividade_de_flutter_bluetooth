@@ -1,0 +1,38 @@
+name: conectividade_auth_bluetooth
+
+description: Projeto didatico Flutter para ensinar conectividade, autenticacao local e Bluetooth Low Energy.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.9.0 <4.0.0'
+  flutter: '>=3.35.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Verifica os tipos de conectividade ativos: Wi-Fi, dados moveis, Ethernet etc.
+  connectivity_plus: 7.1.1
+
+  # Permite varredura e comunicacao com dispositivos Bluetooth Low Energy (BLE).
+  flutter_blue_plus: 2.2.1
+
+  # Solicita permissoes em tempo de execucao no Android/iOS.
+  permission_handler: 12.0.1
+
+  # Persistencia simples de sessao local para a autenticacao didatica.
+  shared_preferences: 2.5.5
+
+  # Gerenciamento de estado com ChangeNotifier de forma simples para iniciantes.
+  provider: 6.1.5+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: 6.0.0
+
+flutter:
+  uses-material-design: true

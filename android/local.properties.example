@@ -1,0 +1,4 @@
+# Copie este arquivo para android/local.properties e ajuste o caminho se necessario.
+# Windows exemplo: flutter.sdk=C:\\src\\flutter
+# Linux exemplo: flutter.sdk=/opt/flutter
+flutter.sdk=/CAMINHO/PARA/O/FLUTTER
